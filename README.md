@@ -19,7 +19,7 @@ indicadores agregados para el equipo de producto.
 | Entrega | Fecha | Informe | Archivos de apoyo |
 |---|---|---|---|
 | E1 · Diseño de datos | 16-nov-2026 | [`entregas/E1/informe.pdf`](entregas/E1/informe.pdf) | [`entregas/E1/anexos/`](entregas/E1/anexos/) |
-| E2 · Ingesta y procesamiento | 30-nov-2026 | [`entregas/E2/informe.pdf`](entregas/E2/informe_E2.pdf) | [`entregas/E2/src/`](entregas/E2/src/) |
+| E2 · Ingesta y procesamiento | 30-nov-2026 | [`entregas/E2/informe.pdf`](entregas/E2/Informe_E2.pdf) | [`entregas/E2/src/`](entregas/E2/src/) |
 | E3 · Datos para ML y arquitectura final | 14-dic-2026 | `entregas/E3/informe.pdf` | `entregas/E3/src/` |
 
 El registro de decisiones del proyecto está en [`decisiones.md`](decisiones.md).
